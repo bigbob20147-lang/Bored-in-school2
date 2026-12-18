@@ -1,0 +1,8 @@
+{
+  "name": "fun-sites-proxy",
+  "version": "1.0.0",
+  "main": "proxy.js",
+  "scripts": { "start": "node proxy.js" },
+  "dependencies": { "express": "^4.19.2", "cheerio": "^1.0.0" },
+  "engines": { "node": ">=18" }
+}
